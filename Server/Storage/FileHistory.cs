@@ -4,7 +4,6 @@ using System.Text.Json;
 
 namespace Server.Storage;
 
-// Отдельный файл на сообщение позволяет менять текст без перезаписи всех изображений.
 public sealed class FileHistory(string directory) : IHistory
 {
     private string FileName(long id) => Path.Combine(directory, $"{id:D20}.json");
